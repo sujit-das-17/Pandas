@@ -1,2 +1,3 @@
-# Pandas
-This is how i learned pandas.
+# Pandas-journey
+My learning journey through the Pandas library following Corey Schafer’s tutorials + personal practice & projects.
+
